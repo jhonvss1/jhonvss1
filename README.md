@@ -19,9 +19,9 @@ Respondo pela direção do produto e pela engenharia: arquitetura, backend, fron
 |---|---|
 | Backend | C#, .NET, Clean Architecture, Entity Framework Core, PostgreSQL, Redis |
 | Frontend | Angular (SSR), TypeScript |
-| Integrações | Evolution API (WhatsApp), Asaas (cobrança), Resend (e-mail) |
+| Integrações | Evolution API (WhatsApp), Asaas (cobrança), Resend (e-mail), Web Push, Cloudflare R2 (arquivos) |
 | Processamento | Hangfire para tarefas em segundo plano |
-| Operação | Docker, AWS, Cloudflare, GitHub Actions, Seq (logs), Uptime Kuma (monitoramento) |
+| Operação | Docker, Cloudflare, GitHub Actions, Seq (logs), Uptime Kuma (monitoramento) |
 
 ---
 
@@ -34,7 +34,7 @@ Também desenvolvo a **Bezalel Comercial**, aplicação interna da Bezalel para 
 - **Backend:** C#, .NET, Node.js (Fastify), APIs REST e SOAP, Entity Framework Core, Hangfire, integrações fiscais (NF-e, NFS-e, SEFAZ)
 - **Frontend:** Angular, TypeScript, JavaScript
 - **Dados:** PostgreSQL, MySQL, SQL Server, Prisma
-- **Infraestrutura e operação:** Docker, AWS, CI/CD, observabilidade e monitoramento
+- **Infraestrutura e operação:** Docker, Cloudflare, CI/CD, observabilidade e monitoramento
 - **Práticas:** Domain-Driven Design, SOLID, Clean Code, Design Patterns
 
 ---
