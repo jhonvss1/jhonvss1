@@ -1,6 +1,6 @@
 # Jhon Vitor Santos Silva
 
-Desenvolvedor de software, CEO e fundador da **Bezalel Software**, empresa que desenvolve o **Braggo**, plataforma de automação e fidelização para barbearias.
+Desenvolvedor de software, CEO e fundador da **[Bezalel Software](https://bezalelsoftware.com.br)**, empresa que desenvolve o **Braggo**, plataforma de automação e fidelização para barbearias.
 Construí o Braggo do zero e o levei ao mercado: da arquitetura e da entrega técnica ao relacionamento com os clientes e à evolução do produto a partir do que eles pedem.
 
 Aracaju, SE · [LinkedIn](https://www.linkedin.com/in/jhon-santos-vs1/) · [E-mail](mailto:jvstech20@gmail.com)
