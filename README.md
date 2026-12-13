@@ -1,7 +1,7 @@
 # Jhon Vitor Santos Silva
 
 Desenvolvedor de software, CEO e fundador do **Braggo**, plataforma de automação e fidelização para barbearias.
-Atuo com C# e .NET no backend e Angular no frontend, com foco em APIs, integrações e arquitetura de fácil manutenção.
+Construí o produto do zero e o levei ao mercado: da arquitetura e da entrega técnica ao relacionamento com os clientes e à evolução do produto a partir do que eles pedem.
 
 Aracaju, SE · [LinkedIn](https://www.linkedin.com/in/jhon-santos-vs1/) · [E-mail](mailto:jvstech20@gmail.com)
 
@@ -11,25 +11,30 @@ Aracaju, SE · [LinkedIn](https://www.linkedin.com/in/jhon-santos-vs1/) · [E-ma
 
 ### Braggo — [braggo.com.br](https://braggo.com.br/)
 
-Produto comercial em produção que automatiza a rotina da barbearia e ajuda a trazer o cliente de volta. O cliente agenda sozinho pelo portal, a barbearia acompanha tudo em um painel e usa promoções de horário para ocupar a agenda e estimular o retorno. Respondo pela direção do produto e pela engenharia.
+Produto comercial em produção que automatiza a rotina da barbearia e ajuda a trazer o cliente de volta. O cliente agenda sozinho pelo portal, a barbearia acompanha tudo em um painel e usa promoções de horário para ocupar a agenda e estimular o retorno.
 
-| Camada | Tecnologias |
+Respondo pela direção do produto e pela engenharia: arquitetura, backend, frontend, infraestrutura, monitoramento e contato direto com os clientes. Os repositórios são privados.
+
+| Área | O que usamos |
 |---|---|
-| Backend | C#, .NET, Clean Architecture, PostgreSQL |
-| Frontend | Angular, TypeScript, Signals, SSR |
-| Infraestrutura | Docker, AWS, GitHub Actions |
+| Backend | C#, .NET, Clean Architecture, Entity Framework Core, PostgreSQL, Redis |
+| Frontend | Angular (SSR), TypeScript |
+| Integrações | Evolution API (WhatsApp), Asaas (cobrança), Resend (e-mail) |
+| Processamento | Hangfire para tarefas em segundo plano |
+| Operação | Docker, AWS, Cloudflare, GitHub Actions, Seq (logs), Uptime Kuma (monitoramento) |
 
-Os repositórios do Braggo são privados.
+---
+
+Também desenvolvo a **Bezalel Comercial**, aplicação interna da Bezalel para prospectar e acompanhar vendas dos produtos da empresa (Node.js, Fastify, TypeScript e Prisma).
 
 ---
 
 ## Experiência técnica
 
-- **Backend:** C#, .NET, Entity Framework Core, APIs REST, Hangfire, Seq
-- **Frontend:** TypeScript, JavaScript, Angular
-- **Bancos de dados:** PostgreSQL, MySQL, SQL Server
-- **Infraestrutura:** Docker, AWS (S3), Git, CI/CD com GitHub Actions
-- **Integrações:** serviços REST e SOAP, NF-e, NFS-e e SEFAZ
+- **Backend:** C#, .NET, Node.js (Fastify), APIs REST e SOAP, Entity Framework Core, Hangfire, integrações fiscais (NF-e, NFS-e, SEFAZ)
+- **Frontend:** Angular, TypeScript, JavaScript
+- **Dados:** PostgreSQL, MySQL, SQL Server, Prisma
+- **Infraestrutura e operação:** Docker, AWS, CI/CD, observabilidade e monitoramento
 - **Práticas:** Domain-Driven Design, SOLID, Clean Code, Design Patterns
 
 ---
