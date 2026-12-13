@@ -1,7 +1,7 @@
 # Jhon Vitor Santos Silva
 
-Desenvolvedor de software, CEO e fundador do **Braggo**, plataforma de automação e fidelização para barbearias.
-Construí o produto do zero e o levei ao mercado: da arquitetura e da entrega técnica ao relacionamento com os clientes e à evolução do produto a partir do que eles pedem.
+Desenvolvedor de software, CEO e fundador da **Bezalel Software**, empresa que desenvolve o **Braggo**, plataforma de automação e fidelização para barbearias.
+Construí o Braggo do zero e o levei ao mercado: da arquitetura e da entrega técnica ao relacionamento com os clientes e à evolução do produto a partir do que eles pedem.
 
 Aracaju, SE · [LinkedIn](https://www.linkedin.com/in/jhon-santos-vs1/) · [E-mail](mailto:jvstech20@gmail.com)
 
@@ -11,7 +11,7 @@ Aracaju, SE · [LinkedIn](https://www.linkedin.com/in/jhon-santos-vs1/) · [E-ma
 
 ### Braggo — [braggo.com.br](https://braggo.com.br/)
 
-Produto comercial em produção que automatiza a rotina da barbearia e ajuda a trazer o cliente de volta. O cliente agenda sozinho pelo portal, a barbearia acompanha tudo em um painel e usa promoções de horário para ocupar a agenda e estimular o retorno.
+Produto comercial da Bezalel Software, em produção, que automatiza a rotina da barbearia e ajuda a trazer o cliente de volta. O cliente agenda sozinho pelo portal, a barbearia acompanha tudo em um painel e usa promoções de horário para ocupar a agenda e estimular o retorno.
 
 Respondo pela direção do produto e pela engenharia: arquitetura, backend, frontend, infraestrutura, monitoramento e contato direto com os clientes. Os repositórios são privados.
 
@@ -25,7 +25,7 @@ Respondo pela direção do produto e pela engenharia: arquitetura, backend, fron
 
 ---
 
-Também desenvolvo a **Bezalel Comercial**, aplicação interna da Bezalel para prospectar e acompanhar vendas dos produtos da empresa (Node.js, Fastify, TypeScript e Prisma).
+Pela Bezalel Software, também desenvolvo a **Bezalel Comercial**, aplicação interna para prospectar e acompanhar vendas dos produtos da empresa (Node.js, Fastify, TypeScript e Prisma).
 
 ---
 
